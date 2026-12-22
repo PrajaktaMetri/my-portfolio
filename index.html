@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | BCA Student</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7fc;
+    color: #29243b;
+}
+
+/* Navigation */
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px #ddd;
+    z-index: 100;
+}
+
+.logo {
+    color: #7950c8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29243b;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #7950c8;
+}
+
+/* Home */
+#home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.home-content h3 {
+    font-size: 22px;
+    color: #7950c8;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.home-content p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #7950c8;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+/* Common Sections */
+section {
+    padding: 70px 10%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 32px;
+    color: #7950c8;
+    margin-bottom: 35px;
+}
+
+/* About */
+#about {
+    background: white;
+    text-align: center;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Education */
+.education-box {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-left: 5px solid #7950c8;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.education-box h3 {
+    color: #7950c8;
+    margin-bottom: 10px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 20px 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #7950c8;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.project h3 {
+    color: #7950c8;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+#contact {
+    background: white;
+    text-align: center;
+}
+
+#contact p {
+    margin: 15px;
+}
+
+/* Footer */
+footer {
+    background: #29243b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <div class="logo">My Portfolio</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home">
+    <div class="home-content">
+        <h3>Hello, Welcome to My Portfolio</h3>
+
+        <h1>I'm prajeta</h1>
+
+        <p>BCA 6th Semester Student | Aspiring Web Developer</p>
+
+        <a href="#about" class="btn">About Me</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2 class="heading">About Me</h2>
+
+    <p>
+        I am a BCA 6th Semester student with an interest in
+        web development and programming. I have knowledge of
+        HTML, CSS, JavaScript, C, C#, PHP and other technologies.
+        I enjoy learning new skills and developing creative
+        projects. My goal is to build a successful career
+        in the IT industry.
+    </p>
+</section>
+
+<!-- Education Section -->
+<section id="education">
+    <h2 class="heading">My Education</h2>
+
+    <div class="education-box">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>KLE's SSMS BCA College, Athani</p>
+        <p>Currently studying - 6th Semester</p>
+    </div>
+
+    <div class="education-box">
+        <h3>PUC (12th)</h3>
+        <p>J A PU College, Athani</p>
+        <p>Completed in 2024</p>
+    </div>
+
+    <div class="education-box">
+        <h3>SSLC (10th)</h3>
+        <p>Vidhyapit School</p>
+        <p>Completed in 2022</p>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2 class="heading">My Technical Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">C#</div>
+        <div class="skill">PHP</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Python</div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2 class="heading">My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A responsive personal portfolio website
+                developed using HTML, CSS and JavaScript.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>
+                A project designed to manage student
+                details and academic information.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Web Development Project</h3>
+            <p>
+                A website project created using
+                frontend web development technologies.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2 class="heading">Contact Me</h2>
+
+    <p>Email: yourmail@gmail.com</p>
+    <p>Location: Athani, Karnataka</p>
+
+    <a href="mailto:yourmail@gmail.com" class="btn">
+        Send Email
+    </a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 My Portfolio | Designed by Your Name</p>
+</footer>
+
+<script>
+// Welcome message
+console.log("Welcome to my portfolio!");
+
+// Button click event
+document.querySelector(".btn").addEventListener("click", function() {
+    console.log("About Me section opened");
+});
+</script>
+
+</body>
+</html>
